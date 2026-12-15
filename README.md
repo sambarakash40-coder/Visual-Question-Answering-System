@@ -1,18 +1,21 @@
-👁️ Visual Question Answering (VQA) System
+👁️ VISUAL QUESTION ANSWERING (VQA) SYSTEM
 
 🤖 An AI-Powered Image Understanding & Question Answering Application
 
 A multimodal AI application that analyzes images and answers natural-language questions using the pretrained BLIP (Bootstrapping Language-Image Pre-training) Model.
 
 
+___________________________________
 
-📌 Project Overview
+
+📌 PROJECT OVERVIEW
 
 The Visual Question Answering (VQA) System is a Python-based AI application that accepts an image and a question from the user, analyzes both visual and textual information, and generates a relevant text-based answer.
 
 It uses the Salesforce BLIP model through Hugging Face Transformers and provides an interactive web interface using Gradio.
 
-✨ Features
+
+✨ FEATURES
 
 - 🖼️ Upload images through an interactive interface.
 - 💬 Ask natural-language questions about images.
@@ -20,7 +23,7 @@ It uses the Salesforce BLIP model through Hugging Face Transformers and provides
 - 🔍 Analyze visual and textual information together.
 - 🌐 Simple and user-friendly Gradio interface.
 
-🛠️ Technologies Used
+🛠️ TECHNOLOGIES USED
 
 Technology| Purpose
 🐍 Python| Core programming language
@@ -31,13 +34,15 @@ Technology| Purpose
 🔥 PyTorch| Deep learning framework
 
 
-Model Used
+MODEL USED
 
 Salesforce/blip-vqa-base
 
 BLIP is a vision-language model designed for image and text understanding tasks.
 
-⚙️ How It Works
+__________________________________
+
+⚙️ HOW IT WORKS
 
 1. 📤 User uploads an image.
 2. ❓ User enters a question about the image.
@@ -46,7 +51,9 @@ BLIP is a vision-language model designed for image and text understanding tasks.
 5. 💡 The model generates an answer.
 6. 📋 Gradio displays the final result.
 
-📂 Project Structure
+
+
+📂 PROJECT STRUCTURE
 
 Visual-Question-Answering-System/
 │
@@ -56,7 +63,7 @@ Visual-Question-Answering-System/
 └── Question Answering (1).docx
 
 
-💻 Installation & Setup
+💻 INSTALLATION & SETUP
 
 1. Clone the repository
 
@@ -70,13 +77,15 @@ cd Visual-Question-Answering-System
 
 pip install -r requirements.txt
 
-🚀 Run the Application
+
+🚀 RUN THE APPLICATION
 
 python app.py
 
 The Gradio interface will launch in your browser.
 
-🧪 Example
+
+🧪 EXAMPLE
 
 🖼️ Input: An image containing a backpack.
 
@@ -84,15 +93,17 @@ The Gradio interface will launch in your browser.
 
 ✅ Expected Answer: Backpack.
 
-🌐 Live Demo
+_________________________________
+
+🌐 LIVE DEMO
 
 A temporary Gradio demo was created using Google Colab.
 
 🔗 "Click Here to Try the VQA Application" (https://40a1f70ee98b385772.gradio.live/)
 
-⚠️ Note: The demo link works only while the Google Colab session is active.
+__________________________________
 
-🎓 Project Information
+🎓 PROJECT INFORMATION
 
 - 👨‍🎓 Project Name: Visual Question Answering System
 - 🏫 College: Deep's Degree College
@@ -100,15 +111,17 @@ A temporary Gradio demo was created using Google Colab.
 - 🏛️ University: University of Mumbai
 - 📚 Project Type: Academic Project
 
-🔮 Future Enhancements
+
+🔮 FUTURE ENHANCEMENTS
 
 - 🌍 Deploy the application on a permanent hosting platform.
 - 🎯 Improve answer accuracy.
 - 🖼️ Support additional image understanding tasks.
 - 🎨 Enhance the user interface.
 
+______________________________________
 
-👨‍💻 Author
+👨‍💻 AUTHOR
 
 Akash Sambar
 
@@ -118,6 +131,6 @@ Akash Sambar
 
 
 
-⭐ If you find this project interesting, don't forget to explore the repository!
+⭐ IF YOU FIND THIS PROJECT INTERESTING, DON'T FORGET TO EXPLORE THE REPOSITORY!
 
-💙 Thank you for visiting!
+💙 THANK YOU FOR VISITING!
