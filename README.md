@@ -32,3 +32,11 @@ python app.py
 Project Type
 
 TY B.Sc. Data Science Project
+
+Live Demo
+
+Try the Visual Question Answering System online:
+
+"Click Here to Open Live VQA Demo" (https://40a1f70ee98b385772.gradio.live/)
+
+Note: The demo is temporary and works while the Google Colab session is active.
